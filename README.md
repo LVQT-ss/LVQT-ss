@@ -26,6 +26,9 @@ I build and fix production web apps — the parts where "it almost works" isn't 
 | **[ai-workflow-kit](https://github.com/LVQT-ss/ai-workflow-kit)** — spec-driven AI development kit | How I keep AI-generated code safe: 1 human checkpoint per batch, security DO-NOT lists from real audit findings, acceptance-criteria-as-tests |
 | **[SHOPC](https://github.com/LVQT-ss/SHOPC)** — cross-platform e-commerce (Web + Android) | VietQR + Casso webhook payments with realtime confirmation · PC-builder with hardware compatibility rules · admin analytics |
 | **[CakeStory API](https://github.com/LVQT-ss/CakeStory_BE)** — AI cake-design platform backend | OpenAI GPT-4 integration · 25+ table schema design |
+| **[Dental Clinic](https://dental-clinic-nine-sigma.vercel.app)** — clinic booking landing page ([source](https://github.com/LVQT-ss/dental-clinic)) | Next.js 16 + Framer Motion · animated hero/scroll UI, appointment booking flow |
+| **[Home Services](https://home-services-lilac.vercel.app)** — home services landing page ([source](https://github.com/LVQT-ss/home-services)) | Next.js 16 + GSAP · scroll-triggered animation, services/FAQ/testimonials sections |
+| **[Tea Garden](https://tea-garden-hazel.vercel.app)** — eco/sustainability landing page ([source](https://github.com/LVQT-ss/tea-garden)) | Next.js 16 + Tailwind · gallery, animated ticker, donation CTA |
 
 ## Experience
 
