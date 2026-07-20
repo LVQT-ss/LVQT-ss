@@ -2,8 +2,9 @@
   
 # 👋 Hi, I'm Lê Viết Quốc Thịnh
 
-### 💻 Full-Stack Developer | System Architecture Enthusiast
+### 💻 Full-Stack Product Developer
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-C8A96E?style=for-the-badge&logo=vercel&logoColor=black)](https://portfolio-v2-one-swart.vercel.app/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/levietquocthinh/)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LVQT-ss)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:levietquocthinh@gmail.com)
@@ -99,6 +100,8 @@
 ### 🏠 HomePro — Home Services Landing Page
 [**Live Demo**](https://home-services-lilac.vercel.app) · [**Source Code**](https://github.com/LVQT-ss/home-services)
 
+<a href="https://home-services-lilac.vercel.app"><img src="https://raw.githubusercontent.com/LVQT-ss/portfolio-v2/main/public/images/homepro.png" alt="HomePro landing page preview" width="720" /></a>
+
 **Tech Stack:** Next.js 16, TypeScript, Tailwind CSS, GSAP
 
 - 🧭 Designed a conversion-focused journey across services, guarantees, testimonials, FAQs, and contact CTAs
@@ -108,6 +111,8 @@
 
 ### 🌿 Tea Garden — Environmental Awareness Landing Page
 [**Live Demo**](https://tea-garden-olive.vercel.app) · [**Source Code**](https://github.com/LVQT-ss/tea-garden)
+
+<a href="https://tea-garden-olive.vercel.app"><img src="https://raw.githubusercontent.com/LVQT-ss/portfolio-v2/main/public/images/tea-garden.png" alt="Tea Garden landing page preview" width="720" /></a>
 
 **Tech Stack:** Next.js 16, TypeScript, Tailwind CSS, Motion
 
@@ -135,8 +140,6 @@
 ## 🏆 Achievements
 
 - 🎓 **Software Engineering Graduate** at FPT University
-- 💼 **Full-Stack Developer** currently working at Galasoft
+- 💼 **Full-Stack Developer** building production healthcare software
 - 💻 **DevOps & Cloud Practitioner** with hands-on enterprise-level experience
 - 🚀 **Built KEYHAY** - A production-level system handling real-time transactions
-- 🏅 **IELTS 5.5** - English Proficiency
-****
