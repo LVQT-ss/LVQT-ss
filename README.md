@@ -80,7 +80,7 @@
 - 🔄 Built real-time transaction event-driven architecture using Socket.IO & BullMQ.
 - 🚀 Orchestrated fully automated CI/CD deployment pipelines using GitHub Actions & Docker.
 
-### 🛒 [E-Commerce Computer Platform](https://github.com/LVQT-ss/SHOPC.git)
+### 🛒 [E-Commerce Computer Platform](https://github.com/LVQT-ss/shopc-ecommerce)
 **Tech Stack:** React.js, Express.js, React Native, PostgreSQL
 
 - 🌐 Developed cross-platform e-commerce system (Web + Android)
@@ -88,13 +88,33 @@
 - 💳 Integrated VietQR & Casso webhook payment for real-time notifications
 - 📊 Built comprehensive admin dashboard with data analytics
 
-### 📱 [POS Mobile Application](https://github.com/LVQT-ss/RN-assigment.git)
+### 📱 [POS Mobile Application](https://github.com/LVQT-ss/pos-mobile-app)
 **Tech Stack:** React Native, Express.js, Google Maps API
 
 - 📍 Integrated Google Maps for live employee location tracking
 - 📲 Built offline-first architecture with data persistence
 - 🧾 Implemented invoice generation with automated PDF export
 - ⚡ Optimized UI rendering for 60 FPS performance
+
+### 🏠 HomePro — Home Services Landing Page
+[**Live Demo**](https://home-services-lilac.vercel.app) · [**Source Code**](https://github.com/LVQT-ss/home-services)
+
+**Tech Stack:** Next.js 16, TypeScript, Tailwind CSS, GSAP
+
+- 🧭 Designed a conversion-focused journey across services, guarantees, testimonials, FAQs, and contact CTAs
+- ✨ Built reusable scroll-reveal interactions and responsive layouts with GSAP
+- 📱 Optimized the experience across desktop, tablet, and mobile breakpoints
+- 🚀 Deployed the production build on Vercel
+
+### 🌿 Tea Garden — Environmental Awareness Landing Page
+[**Live Demo**](https://tea-garden-olive.vercel.app) · [**Source Code**](https://github.com/LVQT-ss/tea-garden)
+
+**Tech Stack:** Next.js 16, TypeScript, Tailwind CSS, Motion
+
+- 🎨 Created a motion-first visual experience with reusable animation patterns
+- 🌱 Structured project, gallery, impact, and participation sections into reusable components
+- ♿ Added responsive navigation and accessible reduced-motion behavior
+- 🚀 Deployed the production build on Vercel
 
 ---
 
