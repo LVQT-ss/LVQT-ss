@@ -49,6 +49,7 @@
 ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 
 ### Databases & Message Queues
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -96,6 +97,14 @@
 - 📲 Built offline-first architecture with data persistence
 - 🧾 Implemented invoice generation with automated PDF export
 - ⚡ Optimized UI rendering for 60 FPS performance
+
+### 🏡 [4Rent - Timeshare Rental Platform](https://github.com/LVQT-ss/be_Timeshare)
+**Tech Stack:** Java, Spring Boot, Spring Security, Spring Data JPA, JWT, PostgreSQL
+
+- 🔐 Built secure authentication & role-based access with Spring Security and JWT
+- 🏗️ Designed relational schema and REST APIs with Spring Data JPA, documented via Swagger
+- 📅 Implemented flexible timeshare booking and listing flow for owners and renters
+- 📋 Delivered full SDLC artifacts — ERD, SRS, Use Case diagrams, and Jira-tracked sprints
 
 ### 🏠 HomePro — Home Services Landing Page
 [**Live Demo**](https://home-services-lilac.vercel.app) · [**Source Code**](https://github.com/LVQT-ss/home-services)
